@@ -1,0 +1,14 @@
+C:\Users\Илья\Desktop\MalkovLabi\MalkovLabiOP\MalkovLab3\bin\Debug\net10.0\MalkovLab3.exe
+C:\Users\Илья\Desktop\MalkovLabi\MalkovLabiOP\MalkovLab3\bin\Debug\net10.0\MalkovLab3.deps.json
+C:\Users\Илья\Desktop\MalkovLabi\MalkovLabiOP\MalkovLab3\bin\Debug\net10.0\MalkovLab3.runtimeconfig.json
+C:\Users\Илья\Desktop\MalkovLabi\MalkovLabiOP\MalkovLab3\bin\Debug\net10.0\MalkovLab3.dll
+C:\Users\Илья\Desktop\MalkovLabi\MalkovLabiOP\MalkovLab3\bin\Debug\net10.0\MalkovLab3.pdb
+C:\Users\Илья\Desktop\MalkovLabi\MalkovLabiOP\MalkovLab3\obj\Debug\net10.0\MalkovLab3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Илья\Desktop\MalkovLabi\MalkovLabiOP\MalkovLab3\obj\Debug\net10.0\MalkovLab3.AssemblyInfoInputs.cache
+C:\Users\Илья\Desktop\MalkovLabi\MalkovLabiOP\MalkovLab3\obj\Debug\net10.0\MalkovLab3.AssemblyInfo.cs
+C:\Users\Илья\Desktop\MalkovLabi\MalkovLabiOP\MalkovLab3\obj\Debug\net10.0\MalkovLab3.csproj.CoreCompileInputs.cache
+C:\Users\Илья\Desktop\MalkovLabi\MalkovLabiOP\MalkovLab3\obj\Debug\net10.0\MalkovLab3.dll
+C:\Users\Илья\Desktop\MalkovLabi\MalkovLabiOP\MalkovLab3\obj\Debug\net10.0\refint\MalkovLab3.dll
+C:\Users\Илья\Desktop\MalkovLabi\MalkovLabiOP\MalkovLab3\obj\Debug\net10.0\MalkovLab3.pdb
+C:\Users\Илья\Desktop\MalkovLabi\MalkovLabiOP\MalkovLab3\obj\Debug\net10.0\MalkovLab3.genruntimeconfig.cache
+C:\Users\Илья\Desktop\MalkovLabi\MalkovLabiOP\MalkovLab3\obj\Debug\net10.0\ref\MalkovLab3.dll

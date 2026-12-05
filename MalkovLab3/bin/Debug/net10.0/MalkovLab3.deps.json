@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "MalkovLab3/1.0.0": {
+        "runtime": {
+          "MalkovLab3.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MalkovLab3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
